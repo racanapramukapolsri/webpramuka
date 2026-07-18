@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adat Racana Politeknik Negeri Sriwijaya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#0f172a;
+overflow-x:hidden;
+color:white;
+cursor:crosshair;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+min-height:100dvh;
+
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("poto/racana.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+position:relative;
+overflow:hidden;
+
+animation:bgZoom 20s infinite alternate;
+
+}
+
+@keyframes bgZoom{
+
+0%{
+background-size:100%;
+}
+
+100%{
+background-size:110%;
+}
+
+}
+
+/* ================= BATIK ================= */
+
+.batik-left,
+.batik-right{
+
+position:absolute;
+
+top:0;
+
+width:170px;
+height:100%;
+
+opacity:.25;
+
+background-image:
+
+radial-gradient(circle,#ffffff 2px,transparent 3px),
+radial-gradient(circle,#d9d9d9 2px,transparent 3px),
+radial-gradient(circle,#bfbfbf 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:batikMove 12s linear infinite;
+
+filter:drop-shadow(0 0 8px silver);
+
+}
+
+.batik-left{
+
+left:0;
+
+}
+
+.batik-right{
+
+right:0;
+transform:scaleX(-1);
+
+}
+
+@keyframes batikMove{
+
+100%{
+
+background-position:0 200px;
+
+}
+
+}
+
+/* ================= WATERMARK ================= */
+
+.hero-watermark{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:min(70vw,900px);
+
+opacity:.12;
+
+pointer-events:none;
+
+filter:drop-shadow(0 0 40px gold);
+
+animation:rotateLogo 90s linear infinite;
+
+}
+
+@keyframes rotateLogo{
+
+from{
+
+transform:translate(-50%,-50%) rotate(0deg);
+
+}
+
+to{
+
+transform:translate(-50%,-50%) rotate(360deg);
+
+}
+
+}
+
+/* ================= PARTICLES ================= */
+
+.particles{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+background-image:
+radial-gradient(#FFD700 1px,transparent 1px);
+
+background-size:40px 40px;
+
+opacity:.15;
+
+animation:particleMove 15s linear infinite;
+
+}
+
+@keyframes particleMove{
+
+100%{
+
+background-position:0 180px;
+
+}
+
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:12px;
+
+font-size:28px;
+font-weight:800;
+
+color:#FFD700;
+
+}
+
+.logo img{
+
+width:60px;
+height:60px;
+
+border-radius:50%;
+
+background:white;
+
+padding:4px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+0 0 50px rgba(255,215,0,.7),
+0 20px 40px rgba(0,0,0,.6);
+
+animation:logoFloat 4s ease infinite;
+
+}
+
+@keyframes logoFloat{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:30px;
+
+list-style:none;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:600;
+
+position:relative;
+
+}
+
+nav ul li a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+bottom:-5px;
+
+width:0;
+
+height:2px;
+
+background:#FFD700;
+
+transition:.4s;
+
+}
+
+nav ul li a:hover::after{
+
+width:100%;
+
+}
+
+/* ================= CONTENT ================= */
+
+.container{
+
+position:relative;
+
+z-index:5;
+
+width:min(90%,1100px);
+
+margin:auto;
+
+padding-top:150px;
+padding-bottom:80px;
+
+}
+
+.title{
+
+text-align:center;
+
+margin-bottom:50px;
+
+}
+
+.title img{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+background:white;
+
+padding:8px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 25px gold,
+0 0 60px rgba(255,215,0,.7),
+0 20px 50px rgba(0,0,0,.6);
+
+animation:logoFloat 4s ease infinite;
+
+}
+
+.title h3{
+
+margin-top:20px;
+
+color:#FFD700;
+
+letter-spacing:5px;
+
+font-size:clamp(15px,2vw,22px);
+
+}
+
+.title h1{
+
+font-size:clamp(28px,5vw,65px);
+
+margin-top:10px;
+
+text-shadow:
+
+0 0 15px gold,
+0 0 40px gold;
+
+}
+
+.content{
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.content h2{
+
+text-align:center;
+
+font-size:clamp(24px,4vw,38px);
+
+color:#FFD700;
+
+margin-bottom:30px;
+
+text-shadow:0 0 15px gold;
+
+}
+
+.content h3{
+
+font-size:clamp(20px,3vw,28px);
+
+margin-bottom:15px;
+
+color:#FFD700;
+
+}
+
+.content p{
+
+font-size:clamp(15px,2vw,20px);
+
+line-height:2;
+
+margin-bottom:20px;
+
+text-align:justify;
+
+text-shadow:1px 1px 5px black;
+
+}
+
+/* ================= MOTTO ================= */
+
+.motto{
+
+margin-top:50px;
+
+text-align:center;
+
+}
+
+.motto h2{
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+}
+
+.motto p{
+
+font-size:clamp(18px,3vw,30px);
+
+font-weight:bold;
+
+color:#FFD700;
+
+text-shadow:0 0 20px gold;
+
+letter-spacing:2px;
+
+}
+
+/* ================= BUTTON ================= */
+
+.button{
+
+text-align:center;
+
+margin-top:50px;
+
+}
+
+.button a{
+
+padding:15px 40px;
+
+background:#FFD700;
+
+color:black;
+
+font-weight:bold;
+
+text-decoration:none;
+
+border-radius:50px;
+
+box-shadow:0 0 20px gold;
+
+transition:.4s;
+
+}
+
+.button a:hover{
+
+background:white;
+
+transform:translateY(-5px);
+
+box-shadow:0 0 35px gold;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+nav{
+
+padding:18px 5%;
+
+}
+
+nav ul{
+
+gap:18px;
+
+}
+
+.logo{
+
+font-size:22px;
+
+}
+
+.logo img{
+
+width:55px;
+height:55px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+cursor:auto;
+
+}
+
+.hero{
+
+background-attachment:scroll;
+
+}
+
+nav{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:15px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:12px;
+
+}
+
+nav ul li a{
+
+font-size:13px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+}
+
+.logo img{
+
+width:45px;
+height:45px;
+
+}
+
+.container{
+
+padding-top:190px;
+
+width:94%;
+
+}
+
+.title img{
+
+width:100px;
+height:100px;
+
+}
+
+.title h3{
+
+letter-spacing:3px;
+
+}
+
+.content p{
+
+line-height:1.8;
+
+text-align:left;
+
+}
+
+.hero-watermark{
+
+width:90vw;
+
+}
+
+.batik-left,
+.batik-right{
+
+width:70px;
+
+opacity:.1;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.title img{
+
+width:80px;
+height:80px;
+
+}
+
+nav ul li a{
+
+font-size:12px;
+
+}
+
+.logo{
+
+font-size:17px;
+
+}
+
+.logo img{
+
+width:40px;
+height:40px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+<img src="poto/pramuka.jpeg">
+
+<span>RACANA POLSRI</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">BERANDA</a></li>
+<li><a href="sejarah pramuka.html">SEJARAH RACANA</a></li>
+<li><a href="adat.html">ADAT RACANA</a></li>
+<li><a href="budge.html">BADGE RACANA</a></li>
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="batik-left"></div>
+<div class="batik-right"></div>
+
+<img src="poto/graha.jpeg" class="hero-watermark">
+
+<div class="particles"></div>
+
+<div class="container">
+
+<div class="title">
+
+<img src="poto/pramuka.jpeg">
+
+<h3>GERAKAN PRAMUKA</h3>
+
+<h1>RACANA POLITEKNIK NEGERI SRIWIJAYA</h1>
+
+</div>
+
+<div class="content">
+
+<h2>ADAT RACANA POLITEKNIK NEGERI SRIWIJAYA</h2>
+
+<p>
+Adat Racana adalah seperangkat aturan, norma, dan budaya dalam menjalankan kegiatan kepramukaan di lingkungan Racana Politeknik Negeri Sriwijaya guna menjadi wajah dan moral etika Pramuka Politeknik Negeri Sriwijaya.
+</p>
+
+<h3>SENJATA ADAT</h3>
+
+<p>Kujang</p>
+
+<h3>SUGUHAN ADAT</h3>
+
+<p>Bolu Kojo dan Teh Secang</p>
+
+<h2 style="margin-top:60px;">ATURAN ADAT RACANA</h2>
+
+<p>1. Dilarang menggunakan senjata adat tanpa perizinan dari Pemangku Adat.</p>
+<p>2. Dilarang berbicara kasar saat menggunakan seragam Pramuka atau berada di sekretariat.</p>
+<p>3. Dilarang merokok di dalam sekretariat dan lingkungannya.</p>
+<p>4. Dilarang merokok saat menggunakan atribut Racana.</p>
+<p>5. Dilarang mencemarkan nama baik Racana.</p>
+<p>6. Dilarang Mengotori Kesekretariatan.</p>
+<p>7. Bagi Anggota Yang Sudah Mendapatkan Budge Racana, Apabila Tidak Menggunakannya Maka Akan Dihapus Sebagai Anggota 
+      Tetap Dan Dikembalikan Ke Tamu Racana.</p>
+<p>8. Diwajibkan Untuk Bertegur Sapa Jika Bertemu Atau Berpapasan/5S (Senyum, Salam, Sopan, Sapa, dan Santun) Untuk 
+      Anggota Pramuka.</p>
+<p>9. Menaati Semua Aturan Yang Telah Dibuat Oleh Dewan Racana.</p>
+<p>10. Pemberian Sanksi Untuk Pelanggaran Diputuskan Melalui Sidang Dewan Racana.</p>
+
+<p>Segala Hal Yang Melanggar Norma, Mencoreng Etika Dan Merusak Moral Berarti Melanggar Pula Peraturan Adat Racana</p>
+</div>
+</div>
+</section>
+</body>
+</html>
