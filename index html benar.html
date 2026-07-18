@@ -1,0 +1,3362 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adat Racana Politeknik Negeri Sriwijaya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+cursor:none;
+}
+
+body{
+
+background:#08111f;
+overflow-x:hidden;
+color:white;
+
+}
+
+/* HERO */
+
+.hero{
+
+min-height:100dvh;
+
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("poto/racana.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+position:relative;
+overflow:hidden;
+
+animation:bgZoom 18s ease-in-out infinite alternate;
+
+}
+
+@keyframes bgZoom{
+
+0%{
+
+background-size:cover;
+
+}
+
+100%{
+
+background-size:110%;
+
+}
+
+}
+
+/* BATIK */
+
+.batik-left,
+.batik-right{
+
+position:absolute;
+
+top:0;
+
+width:180px;
+
+height:100%;
+
+opacity:.18;
+
+pointer-events:none;
+
+background-image:
+
+radial-gradient(circle,#ffffff 2px,transparent 3px),
+radial-gradient(circle,#d6d6d6 2px,transparent 3px),
+radial-gradient(circle,#c0c0c0 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:batikMove 10s linear infinite;
+
+filter:drop-shadow(0 0 8px silver);
+
+}
+
+.batik-left{
+
+left:0;
+
+}
+
+.batik-right{
+
+right:0;
+
+transform:scaleX(-1);
+
+}
+
+@keyframes batikMove{
+
+0%{
+
+background-position:0 0;
+
+}
+
+100%{
+
+background-position:0 180px;
+
+}
+
+}
+
+/* WATERMARK */
+
+.hero-watermark{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:75vw;
+
+max-width:900px;
+
+opacity:.12;
+
+pointer-events:none;
+
+filter:drop-shadow(0 0 50px gold);
+
+animation:putar 100s linear infinite;
+
+}
+
+@keyframes putar{
+
+from{
+
+transform:translate(-50%,-50%) rotate(0deg);
+
+}
+
+to{
+
+transform:translate(-50%,-50%) rotate(360deg);
+
+}
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:28px;
+
+font-weight:800;
+
+color:#FFD700;
+
+}
+
+.logo img{
+
+width:60px;
+height:60px;
+
+border-radius:50%;
+
+background:white;
+
+padding:4px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+0 0 50px rgba(255,215,0,.8),
+0 15px 40px rgba(0,0,0,.6);
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:30px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD700;
+
+}
+
+/* CONTENT */
+
+.container{
+
+position:relative;
+
+z-index:10;
+
+width:85%;
+
+margin:auto;
+
+padding-top:150px;
+
+text-align:center;
+
+}
+
+.title img{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+background:white;
+
+padding:8px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+0 0 60px rgba(255,215,0,.8),
+0 20px 50px rgba(0,0,0,.7);
+
+animation:logoFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes logoFloat{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+.title h3{
+
+margin-top:20px;
+
+color:#FFD700;
+
+letter-spacing:5px;
+
+}
+
+.title h1{
+
+font-size:60px;
+
+margin-top:15px;
+
+text-shadow:
+
+0 0 20px gold,
+0 0 40px gold;
+
+}
+
+.card{
+    background:none;
+    padding:20px 0;
+    box-shadow:none;
+    border:none;
+}
+
+.card h2{
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+}
+
+.card p{
+
+font-size:18px;
+
+line-height:2;
+
+text-align:justify;
+
+margin-bottom:15px;
+
+}
+
+/* BUTTON */
+
+.button{
+
+margin-top:35px;
+
+}
+
+.button a{
+
+padding:15px 35px;
+
+background:#FFD700;
+
+color:black;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+box-shadow:0 0 20px gold;
+
+transition:.4s;
+
+}
+
+.button a:hover{
+
+background:white;
+
+transform:translateY(-5px);
+
+}
+
+/* CURSOR */
+
+.cursor{
+
+position:fixed;
+
+width:24px;
+height:24px;
+
+border:2px solid gold;
+
+border-radius:50%;
+
+pointer-events:none;
+
+transform:translate(-50%,-50%);
+
+box-shadow:
+
+0 0 15px gold,
+0 0 30px gold,
+0 0 50px rgba(255,215,0,.8);
+
+z-index:99999;
+
+}
+
+/* ===================== */
+/* TABLET */
+/* ===================== */
+
+@media(max-width:1024px){
+
+.title h1{
+
+font-size:42px;
+
+}
+
+.hero-watermark{
+
+width:80vw;
+
+}
+
+}
+
+/* ===================== */
+/* MOBILE */
+/* ===================== */
+
+@media(max-width:768px){
+
+*{
+
+cursor:auto;
+
+}
+
+.cursor{
+
+display:none;
+
+}
+
+nav{
+
+padding:15px 5%;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+}
+
+.logo img{
+
+width:45px;
+height:45px;
+
+}
+
+nav ul{
+
+gap:12px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+nav ul li a{
+
+font-size:13px;
+
+}
+
+.hero{
+
+background-attachment:scroll;
+
+}
+
+.batik-left,
+.batik-right{
+
+width:80px;
+
+opacity:.08;
+
+}
+
+.hero-watermark{
+
+width:90vw;
+
+}
+
+.container{
+
+width:92%;
+
+padding-top:180px;
+
+}
+
+.title img{
+
+width:110px;
+height:110px;
+
+}
+
+.title h3{
+
+font-size:14px;
+
+letter-spacing:3px;
+
+}
+
+.title h1{
+
+font-size:28px;
+
+line-height:1.4;
+
+}
+
+.card{
+
+padding:25px;
+
+border-radius:20px;
+
+}
+
+.card h2{
+
+font-size:24px;
+
+}
+
+.card p{
+
+font-size:15px;
+
+line-height:1.8;
+
+text-align:left;
+
+}
+
+.button a{
+
+padding:12px 25px;
+
+font-size:14px;
+
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<nav>
+
+<div class="logo">
+
+<img src="poto/logo.jpeg">
+
+<span>RACANA POLSRI</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">BERANDA</a></li>
+<li><a href="sejarah pramuka.html">SEJARAH RACANA</a></li>
+<li><a href="adat.html">ADAT RACANA</a></li>
+<li><a href="budge.html">BADGE RACANA</a></li>
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="batik-left"></div>
+
+<div class="batik-right"></div>
+
+<img src="poto/graha.jpeg" class="hero-watermark">
+
+<div class="container">
+
+<div class="title">
+
+<img src="poto/pramuka.jpeg">
+
+<h3>GERAKAN PRAMUKA</h3>
+
+<h1>RACANA POLITEKNIK NEGERI SRIWIJAYA</h1>
+
+</div>
+</div>
+
+</section>
+
+<script>
+
+const cursor = document.querySelector(".cursor");
+
+document.addEventListener("mousemove",(e)=>{
+
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+
+});
+
+</script>
+</section>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<!-- Tampilan desktop tetap pada HP -->
+<meta name="viewport" content="width=1400">
+
+<title>Sejarah Racana Politeknik Negeri Sriwijaya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+overflow-x:auto;
+min-width:1400px;
+}
+
+/* ================= BACKGROUND ================= */
+
+.hero{
+
+min-height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("poto/racana.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+position:relative;
+overflow:hidden;
+
+animation:bgZoom 18s infinite alternate;
+
+}
+
+@keyframes bgZoom{
+
+0%{
+background-size:100%;
+}
+
+100%{
+background-size:110%;
+}
+
+}
+
+/* ================= BATIK ================= */
+
+.batik-left,
+.batik-right{
+
+position:absolute;
+top:0;
+
+width:180px;
+height:100%;
+
+opacity:.18;
+
+background-image:
+
+radial-gradient(circle,#ffffff 2px,transparent 3px),
+radial-gradient(circle,#d9d9d9 2px,transparent 3px),
+radial-gradient(circle,#bfbfbf 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:batikMove 12s linear infinite;
+
+filter:drop-shadow(0 0 8px silver);
+
+}
+
+.batik-left{
+
+left:0;
+
+}
+
+.batik-right{
+
+right:0;
+
+transform:scaleX(-1);
+
+}
+
+@keyframes batikMove{
+
+100%{
+
+background-position:0 180px;
+
+}
+
+}
+
+/* ================= WATERMARK ================= */
+
+.hero-watermark{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:900px;
+
+opacity:.12;
+
+animation:putar 90s linear infinite;
+
+filter:drop-shadow(0 0 40px gold);
+
+}
+
+@keyframes putar{
+
+from{
+
+transform:translate(-50%,-50%) rotate(0deg);
+
+}
+
+to{
+
+transform:translate(-50%,-50%) rotate(360deg);
+
+}
+
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:28px;
+
+font-weight:800;
+
+color:#FFD700;
+
+}
+
+.logo img{
+
+width:60px;
+height:60px;
+
+border-radius:50%;
+
+background:white;
+
+padding:4px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+0 0 50px rgba(255,215,0,.7),
+0 15px 35px rgba(0,0,0,.6);
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:30px;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD700;
+
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+
+width:1100px;
+
+margin:auto;
+
+padding-top:150px;
+
+padding-bottom:80px;
+
+position:relative;
+
+z-index:10;
+
+}
+
+/* ================= TITLE ================= */
+
+.title{
+
+text-align:center;
+
+margin-bottom:40px;
+
+}
+
+.title img{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+background:white;
+
+padding:8px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 25px gold,
+0 0 60px rgba(255,215,0,.8),
+0 20px 50px rgba(0,0,0,.7);
+
+animation:floatLogo 4s ease infinite;
+
+}
+
+@keyframes floatLogo{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.title h3{
+
+color:#FFD700;
+
+letter-spacing:5px;
+
+margin-top:20px;
+
+font-size:22px;
+
+}
+
+.title h1{
+
+font-size:65px;
+
+color:white;
+
+margin-top:10px;
+
+text-shadow:
+
+0 0 20px gold,
+0 0 40px gold;
+
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+
+max-width:1000px;
+
+margin:auto;
+
+padding:20px;
+
+}
+
+.content h2{
+
+text-align:center;
+
+color:#FFD700;
+
+font-size:36px;
+
+margin-bottom:30px;
+
+text-shadow:0 0 10px gold;
+
+}
+
+.content p{
+
+color:white;
+
+font-size:20px;
+
+line-height:2;
+
+margin-bottom:22px;
+
+text-align:justify;
+
+text-shadow:
+
+1px 1px 5px rgba(0,0,0,.8);
+
+}
+
+/* ================= BUTTON ================= */
+
+.button{
+
+text-align:center;
+
+margin-top:40px;
+
+}
+
+.button a{
+
+padding:15px 40px;
+
+background:#FFD700;
+
+color:black;
+
+text-decoration:none;
+
+font-weight:bold;
+
+border-radius:50px;
+
+box-shadow:0 0 20px gold;
+
+transition:.4s;
+
+}
+
+.button a:hover{
+
+background:white;
+
+transform:translateY(-5px);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+<img src="poto/pramuka.jpeg">
+
+<span>RACANA POLSRI</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">BERANDA</a></li>
+<li><a href="sejarah pramuka.html">SEJARAH RACANA</a></li>
+<li><a href="adat.html">ADAT RACANA</a></li>
+<li><a href="budge.html">BADGE RACANA</a></li>
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="batik-left"></div>
+
+<div class="batik-right"></div>
+
+<img src="poto/graha.jpeg" class="hero-watermark">
+
+<div class="container">
+
+<div class="title">
+
+<img src="poto/pramuka.jpeg">
+
+<h3>GERAKAN PRAMUKA</h3>
+
+<h1>SEJARAH RACANA PRAMUKA POLSRI</h1>
+
+</div>
+
+<div class="content">
+
+<p>
+Gerakan Pramuka merupakan wadah pendidikan karakter yang menanamkan nilai kepemimpinan, kemandirian, dan pengabdian kepada masyarakat.
+</p>
+
+<p>
+Berangkat dari semangat tersebut, sekelompok mahasiswa Politeknik Negeri Sriwijaya menggagas terbentuknya komunitas kepramukaan sebagai ruang pembinaan dan pengembangan diri di lingkungan kampus.
+</p>
+
+<p>
+Pramuka Politeknik Negeri Sriwijaya berdiri pada 3 Juni 2017 dan secara administratif disahkan pada 16 September 2021 dengan nama resmi Racana Radja Segentar Alam (03.169) dan Putri Kembang Dadar (03.170).
+</p>
+
+<p>
+Sejak saat itu Racana POLSRI berkembang menjadi wadah pembentukan karakter, kepemimpinan, dan pengabdian bagi mahasiswa.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adat Racana Politeknik Negeri Sriwijaya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#0f172a;
+overflow-x:hidden;
+color:white;
+cursor:crosshair;
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+min-height:100dvh;
+
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("poto/racana.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+position:relative;
+overflow:hidden;
+
+animation:bgZoom 20s infinite alternate;
+
+}
+
+@keyframes bgZoom{
+
+0%{
+background-size:100%;
+}
+
+100%{
+background-size:110%;
+}
+
+}
+
+/* ================= BATIK ================= */
+
+.batik-left,
+.batik-right{
+
+position:absolute;
+
+top:0;
+
+width:170px;
+height:100%;
+
+opacity:.25;
+
+background-image:
+
+radial-gradient(circle,#ffffff 2px,transparent 3px),
+radial-gradient(circle,#d9d9d9 2px,transparent 3px),
+radial-gradient(circle,#bfbfbf 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:batikMove 12s linear infinite;
+
+filter:drop-shadow(0 0 8px silver);
+
+}
+
+.batik-left{
+
+left:0;
+
+}
+
+.batik-right{
+
+right:0;
+transform:scaleX(-1);
+
+}
+
+@keyframes batikMove{
+
+100%{
+
+background-position:0 200px;
+
+}
+
+}
+
+/* ================= WATERMARK ================= */
+
+.hero-watermark{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:min(70vw,900px);
+
+opacity:.12;
+
+pointer-events:none;
+
+filter:drop-shadow(0 0 40px gold);
+
+animation:rotateLogo 90s linear infinite;
+
+}
+
+@keyframes rotateLogo{
+
+from{
+
+transform:translate(-50%,-50%) rotate(0deg);
+
+}
+
+to{
+
+transform:translate(-50%,-50%) rotate(360deg);
+
+}
+
+}
+
+/* ================= PARTICLES ================= */
+
+.particles{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+background-image:
+radial-gradient(#FFD700 1px,transparent 1px);
+
+background-size:40px 40px;
+
+opacity:.15;
+
+animation:particleMove 15s linear infinite;
+
+}
+
+@keyframes particleMove{
+
+100%{
+
+background-position:0 180px;
+
+}
+
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:12px;
+
+font-size:28px;
+font-weight:800;
+
+color:#FFD700;
+
+}
+
+.logo img{
+
+width:60px;
+height:60px;
+
+border-radius:50%;
+
+background:white;
+
+padding:4px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+0 0 50px rgba(255,215,0,.7),
+0 20px 40px rgba(0,0,0,.6);
+
+animation:logoFloat 4s ease infinite;
+
+}
+
+@keyframes logoFloat{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:30px;
+
+list-style:none;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:600;
+
+position:relative;
+
+}
+
+nav ul li a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+bottom:-5px;
+
+width:0;
+
+height:2px;
+
+background:#FFD700;
+
+transition:.4s;
+
+}
+
+nav ul li a:hover::after{
+
+width:100%;
+
+}
+
+/* ================= CONTENT ================= */
+
+.container{
+
+position:relative;
+
+z-index:5;
+
+width:min(90%,1100px);
+
+margin:auto;
+
+padding-top:150px;
+padding-bottom:80px;
+
+}
+
+.title{
+
+text-align:center;
+
+margin-bottom:50px;
+
+}
+
+.title img{
+
+width:150px;
+height:150px;
+
+border-radius:50%;
+
+background:white;
+
+padding:8px;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 25px gold,
+0 0 60px rgba(255,215,0,.7),
+0 20px 50px rgba(0,0,0,.6);
+
+animation:logoFloat 4s ease infinite;
+
+}
+
+.title h3{
+
+margin-top:20px;
+
+color:#FFD700;
+
+letter-spacing:5px;
+
+font-size:clamp(15px,2vw,22px);
+
+}
+
+.title h1{
+
+font-size:clamp(28px,5vw,65px);
+
+margin-top:10px;
+
+text-shadow:
+
+0 0 15px gold,
+0 0 40px gold;
+
+}
+
+.content{
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.content h2{
+
+text-align:center;
+
+font-size:clamp(24px,4vw,38px);
+
+color:#FFD700;
+
+margin-bottom:30px;
+
+text-shadow:0 0 15px gold;
+
+}
+
+.content h3{
+
+font-size:clamp(20px,3vw,28px);
+
+margin-bottom:15px;
+
+color:#FFD700;
+
+}
+
+.content p{
+
+font-size:clamp(15px,2vw,20px);
+
+line-height:2;
+
+margin-bottom:20px;
+
+text-align:justify;
+
+text-shadow:1px 1px 5px black;
+
+}
+
+/* ================= MOTTO ================= */
+
+.motto{
+
+margin-top:50px;
+
+text-align:center;
+
+}
+
+.motto h2{
+
+color:#FFD700;
+
+margin-bottom:20px;
+
+}
+
+.motto p{
+
+font-size:clamp(18px,3vw,30px);
+
+font-weight:bold;
+
+color:#FFD700;
+
+text-shadow:0 0 20px gold;
+
+letter-spacing:2px;
+
+}
+
+/* ================= BUTTON ================= */
+
+.button{
+
+text-align:center;
+
+margin-top:50px;
+
+}
+
+.button a{
+
+padding:15px 40px;
+
+background:#FFD700;
+
+color:black;
+
+font-weight:bold;
+
+text-decoration:none;
+
+border-radius:50px;
+
+box-shadow:0 0 20px gold;
+
+transition:.4s;
+
+}
+
+.button a:hover{
+
+background:white;
+
+transform:translateY(-5px);
+
+box-shadow:0 0 35px gold;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+nav{
+
+padding:18px 5%;
+
+}
+
+nav ul{
+
+gap:18px;
+
+}
+
+.logo{
+
+font-size:22px;
+
+}
+
+.logo img{
+
+width:55px;
+height:55px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+cursor:auto;
+
+}
+
+.hero{
+
+background-attachment:scroll;
+
+}
+
+nav{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:15px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:12px;
+
+}
+
+nav ul li a{
+
+font-size:13px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+}
+
+.logo img{
+
+width:45px;
+height:45px;
+
+}
+
+.container{
+
+padding-top:190px;
+
+width:94%;
+
+}
+
+.title img{
+
+width:100px;
+height:100px;
+
+}
+
+.title h3{
+
+letter-spacing:3px;
+
+}
+
+.content p{
+
+line-height:1.8;
+
+text-align:left;
+
+}
+
+.hero-watermark{
+
+width:90vw;
+
+}
+
+.batik-left,
+.batik-right{
+
+width:70px;
+
+opacity:.1;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.title img{
+
+width:80px;
+height:80px;
+
+}
+
+nav ul li a{
+
+font-size:12px;
+
+}
+
+.logo{
+
+font-size:17px;
+
+}
+
+.logo img{
+
+width:40px;
+height:40px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+<img src="poto/pramuka.jpeg">
+
+<span>RACANA POLSRI</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">BERANDA</a></li>
+<li><a href="sejarah pramuka.html">SEJARAH RACANA</a></li>
+<li><a href="adat.html">ADAT RACANA</a></li>
+<li><a href="budge.html">BADGE RACANA</a></li>
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="batik-left"></div>
+<div class="batik-right"></div>
+
+<img src="poto/graha.jpeg" class="hero-watermark">
+
+<div class="particles"></div>
+
+<div class="container">
+
+<div class="title">
+
+<img src="poto/pramuka.jpeg">
+
+<h3>GERAKAN PRAMUKA</h3>
+
+<h1>RACANA POLITEKNIK NEGERI SRIWIJAYA</h1>
+
+</div>
+
+<div class="content">
+
+<h2>ADAT RACANA POLITEKNIK NEGERI SRIWIJAYA</h2>
+
+<p>
+Adat Racana adalah seperangkat aturan, norma, dan budaya dalam menjalankan kegiatan kepramukaan di lingkungan Racana Politeknik Negeri Sriwijaya guna menjadi wajah dan moral etika Pramuka Politeknik Negeri Sriwijaya.
+</p>
+
+<h3>SENJATA ADAT</h3>
+
+<p style="text-align:center;">Kujang</p>
+
+<h3>SUGUHAN ADAT</h3>
+
+<p style="text-align:center;">bolu kojo dan teh secang</p>
+
+<h2 style="margin-top:60px;">ATURAN ADAT RACANA</h2>
+
+<p>1. Dilarang menggunakan senjata adat tanpa perizinan dari Pemangku Adat.</p>
+<p>2. Dilarang berbicara kasar saat menggunakan seragam Pramuka atau berada di sekretariat.</p>
+<p>3. Dilarang merokok di dalam sekretariat dan lingkungannya.</p>
+<p>4. Dilarang merokok saat menggunakan atribut Racana.</p>
+<p>5. Dilarang mencemarkan nama baik Racana.</p>
+<p>6. Dilarang Mengotori Kesekretariatan.</p>
+<p>7. Bagi Anggota Yang Sudah Mendapatkan Budge Racana, Apabila Tidak Menggunakannya Maka Akan Dihapus Sebagai Anggota 
+      Tetap Dan Dikembalikan Ke Tamu Racana.</p>
+<p>8. Diwajibkan Untuk Bertegur Sapa Jika Bertemu Atau Berpapasan/5S (Senyum, Salam, Sopan, Sapa, dan Santun) Untuk 
+      Anggota Pramuka.</p>
+<p>9. Menaati Semua Aturan Yang Telah Dibuat Oleh Dewan Racana.</p>
+<p>10. Pemberian Sanksi Untuk Pelanggaran Diputuskan Melalui Sidang Dewan Racana.</p>
+
+<p>Segala Hal Yang Melanggar Norma, Mencoreng Etika Dan Merusak Moral Berarti Melanggar Pula Peraturan Adat Racana</p>
+</div>
+</div>
+</section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Badge Racana POLSRI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#0f172a;
+overflow-x:hidden;
+color:white;
+
+}
+
+/* HERO */
+
+.hero{
+
+min-height:100vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.55),
+rgba(0,0,0,.55)
+),
+
+url("poto/racana.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* BATIK */
+
+.batik-left,
+.batik-right{
+
+position:absolute;
+
+top:0;
+
+width:180px;
+
+height:100%;
+
+opacity:.18;
+
+pointer-events:none;
+
+background-image:
+
+radial-gradient(circle,#ffffff 2px,transparent 3px),
+
+radial-gradient(circle,#d9d9d9 2px,transparent 3px),
+
+radial-gradient(circle,#bfbfbf 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:batikMove 12s linear infinite;
+
+filter:drop-shadow(0 0 8px silver);
+
+z-index:1;
+
+}
+
+.batik-left{
+
+left:0;
+
+}
+
+.batik-right{
+
+right:0;
+
+transform:scaleX(-1);
+
+}
+
+@keyframes batikMove{
+
+0%{
+
+background-position:0 0;
+
+}
+
+100%{
+
+background-position:0 180px;
+
+}
+
+}
+
+/* WATERMARK */
+
+.hero-watermark{
+
+position:absolute;
+
+top:50%;
+left:50%;
+
+transform:translate(-50%,-50%);
+
+width:min(70vw,850px);
+
+opacity:.10;
+
+pointer-events:none;
+
+filter:drop-shadow(0 0 40px gold);
+
+animation:spin 90s linear infinite;
+
+}
+
+@keyframes spin{
+
+from{
+
+transform:
+translate(-50%,-50%)
+rotate(0deg);
+
+}
+
+to{
+
+transform:
+translate(-50%,-50%)
+rotate(360deg);
+
+}
+
+}
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:20px 5%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:
+
+clamp(18px,2vw,28px);
+
+font-weight:800;
+
+color:#FFD700;
+
+}
+
+.logo img{
+
+width:60px;
+height:60px;
+
+border-radius:50%;
+
+padding:4px;
+
+background:white;
+
+border:3px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+
+0 0 50px rgba(255,215,0,.7),
+
+0 15px 35px rgba(0,0,0,.6);
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:30px;
+
+}
+
+nav ul li a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+color:#FFD700;
+
+}
+
+/* CONTAINER */
+
+.container{
+
+position:relative;
+
+z-index:5;
+
+width:min(92%,1200px);
+
+margin:auto;
+
+padding-top:150px;
+
+padding-bottom:80px;
+
+}
+
+/* TITLE */
+
+.title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.title h1{
+
+font-size:
+
+clamp(30px,5vw,60px);
+
+text-shadow:
+
+0 0 15px gold,
+
+0 0 40px gold;
+
+}
+
+/* BADGE */
+
+.budge-container{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:60px;
+
+flex-wrap:wrap;
+
+}
+
+.budge-image{
+
+flex:1;
+
+min-width:300px;
+
+text-align:center;
+
+}
+
+.budge-image img{
+
+width:min(100%,320px);
+
+background:white;
+
+padding:15px;
+
+border-radius:20px;
+
+border:4px solid gold;
+
+box-shadow:
+
+0 0 20px gold,
+
+0 0 50px rgba(255,215,0,.7),
+
+0 15px 40px rgba(0,0,0,.6);
+
+transition:.4s;
+
+}
+
+.budge-image img:hover{
+
+transform:scale(1.03);
+
+}
+
+.budge-text{
+
+flex:2;
+
+min-width:320px;
+
+}
+
+.budge-text p{
+
+font-size:
+
+clamp(15px,2vw,19px);
+
+line-height:2;
+
+text-align:justify;
+
+margin-bottom:20px;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero{
+
+background-attachment:scroll;
+
+}
+
+nav{
+
+flex-direction:column;
+
+gap:15px;
+
+padding:15px;
+
+}
+
+nav ul{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:12px;
+
+}
+
+nav ul li a{
+
+font-size:13px;
+
+}
+
+.logo{
+
+font-size:18px;
+
+}
+
+.logo img{
+
+width:45px;
+height:45px;
+
+}
+
+.container{
+
+padding-top:190px;
+
+}
+
+.budge-container{
+
+flex-direction:column;
+
+gap:35px;
+
+}
+
+.budge-text{
+
+width:100%;
+
+}
+
+.budge-text p{
+
+text-align:left;
+
+}
+
+.hero-watermark{
+
+width:90vw;
+
+}
+
+.batik-left,
+.batik-right{
+
+width:70px;
+
+opacity:.10;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+<img src="poto/pramuka.jpeg">
+
+<span>RACANA POLSRI</span>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">BERANDA</a></li>
+
+<li><a href="sejarah pramuka.html">SEJARAH RACANA</a></li>
+
+<li><a href="adat.html">ADAT RACANA</a></li>
+
+<li><a href="budge.html">BADGE RACANA</a></li>
+
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="batik-left"></div>
+
+<div class="batik-right"></div>
+
+<img src="poto/graha.jpeg" class="hero-watermark">
+
+<div class="container">
+
+<div class="title">
+
+<h1>BADGE RACANA POLITEKNIK NEGERI SRIWIJAYA</h1>
+
+</div>
+
+<div class="budge-container">
+
+<div class="budge-image">
+
+<img src="poto/pramuka.jpeg">
+
+</div>
+
+<div class="budge-text">
+
+<p>
+<b>1. Bunga</b><br>
+Melambangkan tempat bernaungnya komunitas Pramuka di Politeknik Negeri Sriwijaya.
+</p>
+
+<p>
+<b>2. Jembatan Ampera</b><br>
+Melambangkan simbol kemakmuran serta identitas daerah bagi Pramuka POLSRI.
+</p>
+
+<p>
+<b>3. Dua Tunas Kelapa</b><br>
+Melambangkan bahwa Pramuka POLSRI memiliki dua satuan yaitu Putra dan Putri.
+</p>
+
+<p>
+<b>4. Ikatan Simpul</b><br>
+Melambangkan ikatan kekeluargaan yang kuat antar anggota.
+</p>
+
+<p>
+<b>5. WOSM</b><br>
+Melambangkan bahwa Pramuka berada di bawah organisasi kepanduan dunia.
+</p>
+
+<p>
+<b>6. Pisau Belatih</b><br>
+Melambangkan pusaka adat serta kesiapan menghadapi tantangan kehidupan.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Struktur Organisasi Racana POLSRI</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:
+linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.88)),
+url("ampera.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+overflow-x:hidden;
+}
+
+/* =========================
+        NAVBAR
+========================= */
+
+.navbar{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(15px);
+border-bottom:2px solid gold;
+z-index:999;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+background:#fff;
+padding:3px;
+border:2px solid gold;
+}
+
+.logo h2{
+color:#FFD700;
+}
+
+.menu{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+.menu a:hover{
+color:#FFD700;
+}
+
+/* =========================
+        HEADER
+========================= */
+
+.header{
+text-align:center;
+padding:80px 20px;
+}
+
+.header-logo{
+width:220px;
+height:220px;
+border-radius:50%;
+padding:8px;
+background:#fff;
+border:5px solid gold;
+box-shadow:0 0 25px gold;
+margin-bottom:25px;
+animation:float 4s ease infinite;
+object-fit:cover;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-10px);
+}
+}
+
+.header h3{
+letter-spacing:5px;
+color:#FFD700;
+}
+
+.header h1{
+font-size:48px;
+margin-top:10px;
+text-shadow:0 0 15px gold;
+}
+
+.divider{
+width:320px;
+height:3px;
+margin:25px auto;
+background:linear-gradient(90deg,transparent,gold,transparent);
+}
+
+/* =========================
+        WRAPPER
+========================= */
+
+.wrapper{
+width:95%;
+max-width:1450px;
+margin:auto;
+}
+
+/* =========================
+        PANEL
+========================= */
+
+.panel{
+padding:60px;
+margin-bottom:60px;
+border-radius:30px;
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,215,0,.25);
+box-shadow:0 15px 35px rgba(0,0,0,.45);
+}
+
+.putra{
+background:linear-gradient(
+135deg,
+rgba(0,48,107,.90),
+rgba(0,15,35,.95)
+);
+}
+
+.putri{
+background:linear-gradient(
+135deg,
+rgba(88,24,119,.90),
+rgba(20,15,45,.95)
+);
+}
+
+/* =========================
+        JUDUL
+========================= */
+
+.judul{
+text-align:center;
+margin-bottom:45px;
+}
+
+.judul h2{
+font-size:38px;
+color:#FFD700;
+}
+
+.judul p{
+margin-top:8px;
+font-size:18px;
+}
+
+/* =========================
+     CARD FOTO BARU
+========================= */
+
+.person-card{
+width:340px;
+margin:0 auto;
+padding:25px;
+text-align:center;
+border-radius:25px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border:2px solid rgba(255,215,0,.35);
+box-shadow:
+0 10px 25px rgba(0,0,0,.35),
+0 0 20px rgba(255,215,0,.18);
+transition:.4s;
+}
+.garis-atas{
+
+width:6px;
+
+height:130px;
+
+margin:15px auto;
+
+background:linear-gradient(
+to bottom,
+#FFD700,
+#FFF6B0,
+#FFD700
+);
+
+border-radius:50px;
+
+box-shadow:
+0 0 12px gold,
+0 0 25px rgba(255,215,0,.7);
+
+position:relative;
+
+}
+
+.garis-atas::before{
+
+content:"";
+
+position:absolute;
+
+top:-8px;
+left:50%;
+
+transform:translateX(-50%);
+
+width:16px;
+height:16px;
+
+background:#FFD700;
+
+border-radius:50%;
+
+box-shadow:0 0 10px gold;
+
+}
+
+.garis-atas::after{
+
+content:"";
+
+position:absolute;
+
+bottom:-8px;
+left:50%;
+
+transform:translateX(-50%);
+
+width:16px;
+height:16px;
+
+background:#FFD700;
+
+border-radius:50%;
+
+box-shadow:0 0 10px gold;
+
+}
+
+.person-card:hover{
+transform:translateY(-8px);
+box-shadow:
+0 20px 40px rgba(0,0,0,.45),
+0 0 30px gold;
+}
+
+/* =========================
+      SEMUA FOTO SAMA
+========================= */
+
+.person-card img,
+.pembina img,
+.ketua img,
+.card img{
+
+width:260px;
+height:260px;
+
+display:block;
+margin:0 auto 20px;
+
+object-fit:cover;
+
+border-radius:50%;
+
+border:6px solid #FFD700;
+
+padding:6px;
+
+background:#fff;
+
+box-shadow:
+0 0 20px gold,
+0 0 45px rgba(255,215,0,.6);
+
+transition:.4s;
+
+}
+
+.person-card:hover img,
+.card:hover img{
+
+transform:scale(1.05);
+
+box-shadow:
+0 0 35px gold,
+0 0 60px rgba(255,215,0,.8);
+
+}
+
+/* =========================
+      NAMA & JABATAN
+========================= */
+
+.person-card h4,
+.card h4,
+.ketua h4{
+margin-top:20px;
+font-size:22px;
+color:#FFD700;
+}
+
+.person-card p,
+.card p{
+
+margin-top:15px;
+
+padding:12px 15px;
+
+width:100%;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,215,0,.4);
+
+border-radius:12px;
+
+font-size:18px;
+
+font-weight:bold;
+
+text-align:center;
+
+color:#fff;
+
+}
+
+
+/* =========================
+      GARIS ORGANISASI
+========================= */
+
+.vertical{
+width:5px;
+height:120px;
+margin:20px auto;
+background:linear-gradient(
+to bottom,
+#FFD700,
+#FFF4B0,
+#FFD700
+);
+border-radius:50px;
+box-shadow:
+0 0 12px gold,
+0 0 25px rgba(255,215,0,.6);
+}
+
+.connector{
+    position:relative;
+    width:6px;
+    height:60px;
+    background:linear-gradient(
+        to bottom,
+        #FFD700,
+        #FFF6B0,
+        #FFD700
+    );
+    margin:0 auto 30px;
+    border-radius:50px;
+    box-shadow:
+        0 0 12px gold,
+        0 0 25px rgba(255,215,0,.7);
+}
+
+.connector::before{
+    content:"";
+    position:absolute;
+    top:-8px;
+    left:50%;
+    transform:translateX(-50%);
+    width:16px;
+    height:16px;
+    background:#FFD700;
+    border-radius:50%;
+    box-shadow:0 0 10px gold;
+}
+
+.connector::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    width:700px;
+    height:4px;
+    background:linear-gradient(
+        to right,
+        #FFD700,
+        #FFF6B0,
+        #FFD700
+    );
+    border-radius:50px;
+    box-shadow:0 0 10px gold;
+}
+
+/* =========================
+      PENGURUS
+========================= */
+
+.officers{
+display:flex;
+justify-content:center;
+gap:35px;
+flex-wrap:wrap;
+}
+.card{
+
+width:340px;
+
+padding:30px 25px;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:flex-start;
+
+text-align:center;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:2px solid rgba(255,215,0,.35);
+
+box-shadow:
+0 15px 35px rgba(0,0,0,.35);
+
+transition:.4s;
+
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 30px gold;
+}
+.person-card,
+.card{
+position:relative;
+overflow:hidden;
+}
+
+.person-card{
+width:350px;
+padding:30px;
+margin:0 auto 20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+border-radius:28px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border:2px solid rgba(255,215,0,.35);
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+transition:.4s;
+}
+
+.person-card:hover::before,
+.card:hover::before{
+top:100%;
+left:100%;
+}
+
+.person-card:hover,
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:
+0 0 20px gold,
+0 0 40px rgba(255,215,0,.5),
+0 15px 35px rgba(0,0,0,.4);
+}
+
+/* =========================
+        DIVISI
+========================= */
+
+.divisi-title{
+text-align:center;
+margin:60px 0 35px;
+font-size:30px;
+color:#FFD700;
+}
+
+.divisi-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.divisi-card{
+display:flex;
+align-items:center;
+gap:15px;
+padding:20px;
+border-radius:18px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,215,0,.25);
+transition:.4s;
+}
+
+.divisi-card:hover{
+transform:translateY(-5px);
+background:rgba(255,215,0,.12);
+}
+
+.divisi-card i{
+font-size:30px;
+color:#FFD700;
+}
+
+.divisi-card h4{
+color:#FFD700;
+margin-bottom:5px;
+}
+
+/* =========================
+        FOOTER
+========================= */
+
+.footer{
+padding:70px 20px;
+text-align:center;
+}
+
+.footer h2{
+color:#FFD700;
+}
+
+/* =========================
+      RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+body{
+background-attachment:scroll;
+}
+
+.navbar{
+flex-direction:column;
+padding:15px;
+gap:15px;
+}
+
+.menu{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.header h1{
+font-size:28px;
+}
+
+.person-card,
+.card{
+width:100%;
+}
+
+.person-card img,
+.card img,
+.ketua img,
+.pembina img{
+width:180px;
+height:180px;
+}
+
+.connector::after{
+width:180px;
+}
+
+.divisi-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="poto/pramuka.jpeg">
+
+<div>
+
+<h2>RACANA POLSRI</h2>
+
+<small>Politeknik Negeri Sriwijaya</small>
+
+</div>
+
+</div>
+<li><a href="Untitled-1.html">STRUKTUR RACANA</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HEADER -->
+
+<div class="header">
+
+<img src="poto/pramuka.jpeg"
+class="header-logo">
+
+<h3>STRUKTUR ORGANISASI</h3>
+
+<h1>RACANA POLITEKNIK NEGERI SRIWIJAYA</h1>
+
+<div class="divider"></div>
+
+</div>
+
+<div class="wrapper">
+
+<section class="panel putra">
+
+<div class="judul">
+
+<h2>RACANA PUTRA</h2>
+
+<p>RAJA SEGENTAR ALAM</p>
+
+</div>
+
+<div class="person-card">
+
+    <img src="poto/pembina-putra.jpg">
+
+    <h4>PEMBINA</h4>
+
+    <p>JONI PRATAMA, S.Pd.I., M.Pd.</p>
+
+</div>
+
+<div class="garis-atas"></div>
+
+<div class="person-card">
+
+    <img src="poto/faqih.png">
+
+    <h4>KETUA RACANA</h4>
+
+    <p>A RAHMAN FAQIH</p>
+
+</div>
+<div class="connector"></div>
+
+<div class="officers">
+
+<div class="card">
+
+<img src="poto/alvi.png">
+
+<h4>SEKRETARIS UMUM</h4>
+
+<p>ALVI DWI YUNANDA</p>
+
+</div>
+
+<div class="card">
+
+<img src="poto/agung.png">
+
+<h4>BENDAHARA UMUM</h4>
+
+<p>AGUNG PRAMBADY</p>
+
+</div>
+
+<div class="card">
+
+<img src="poto/jek.png">
+
+<h4>PEMANGKU ADAT</h4>
+
+<p>ZAKARIYYA</p>
+
+</div>
+</div>
+
+<div class="divisi-title">DIVISI RACANA PUTRA</div>
+
+<div class="divisi-grid">
+
+<div class="divisi-card">
+<i class="fas fa-camera"></i>
+<div>
+<h4>HUMDOK</h4>
+<p>Hubungan Masyarakat & Dokumentasi</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-folder-open"></i>
+<div>
+<h4>KESTARI</h4>
+<p>Kesekretariatan</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-book-open"></i>
+<div>
+<h4>MIKAT</h4>
+<p>Minat dan Bakat</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-hand-holding-dollar"></i>
+<div>
+<h4>DANUS</h4>
+<p>Dana dan Usaha</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-users"></i>
+<div>
+<h4>PSDM</h4>
+<p>Pengembangan Sumber Daya Manusia</p>
+</div>
+</div>
+</div>
+
+</section>
+
+
+
+<!-- RACANA PUTRI -->
+
+<section class="panel putri">
+
+<div class="judul">
+
+<h2>RACANA PUTRI</h2>
+
+<p>PUTRI KEMBANG DADAR</p>
+
+</div>
+
+
+<div class="person-card">
+
+    <img src="poto/pembina-putri.jpg" alt="Pembina Putri">
+
+    <h4>PEMBINA</h4>
+
+    <p>GEMALA CAHYA, S.Pi., M.Si.</p>
+
+</div>
+
+<div class="garis-atas"></div>
+
+<div class="person-card">
+
+    <img src="poto/desta.png" alt="Ketua Racana Putri">
+
+    <h4>KETUA RACANA</h4>
+
+    <p>DESTA ANJELIA</p>
+
+</div>
+
+<div class="connector"></div>
+
+<div class="officers">
+
+<div class="card">
+<img src="poto/kiki.png">
+<h4>SEKRETARIS UMUM</h4>
+<p>RIZKY RAHMA DANIYA</p>
+</div>
+
+<div class="card">
+<img src="poto/marta.png">
+<h4>BENDAHARA UMUM</h4>
+<p>MARTA</p>
+</div>
+
+<div class="card">
+<img src="poto/nia.png">
+<h4>PEMANGKU ADAT</h4>
+<p>NIA AGUSTINA</p>
+</div>
+
+</div>
+
+<div class="divisi-title">DIVISI RACANA PUTRI</div>
+
+<div class="divisi-grid">
+
+<div class="divisi-card">
+<i class="fas fa-camera"></i>
+<div>
+<h4>HUMDOK</h4>
+<p>Hubungan Masyarakat & Dokumentasi</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-folder-open"></i>
+<div>
+<h4>KESTARI</h4>
+<p>Kesekretariatan</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-book-open"></i>
+<div>
+<h4>MIKAT</h4>
+<p>Minat dan Bakat</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-hand-holding-dollar"></i>
+<div>
+<h4>DANUS</h4>
+<p>Dana dan Usaha</p>
+</div>
+</div>
+
+<div class="divisi-card">
+<i class="fas fa-users"></i>
+<div>
+<h4>PSDM</h4>
+<p>Pengembangan Sumber Daya Manusia</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<div class="footer">
+
+<h2>"Dari Pramuka Untuk Semua"</h2>
+</div>
+
+</body>
+</html>
